@@ -16,9 +16,10 @@ O `main.py` faz a limpeza e gera `data_processed/sales_clean.csv`, usado pelo ap
 
 ## Como instalar, configurar e rodar
 
-1. Instale o [uv](https://docs.astral.sh/uv/) e clone o repositório.
-2. Copie `.env.example` para `.env` e coloque a sua chave do OpenRouter.
-3. Rode:
+1. Instale o [uv](https://docs.astral.sh/uv/) ou pelo pip `py -m pip install uv` 
+2. Clone o repositório.
+3. Copie `.env.example` para `.env` e coloque a sua chave do OpenRouter.
+4. Rode:
 
 ```
 uv sync
