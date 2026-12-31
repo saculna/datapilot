@@ -1,0 +1,121 @@
+order_id,order_date,customer_id,city,category,product,quantity,unit_price,total_amount,status
+ORD-1059,2024-01-06,CUST-106,Campinas,Livros,Python para Dados,2,95.0,190.0,pending
+ORD-1116,2024-01-16,CUST-126,Campinas,Casa,Cafeteira,4,299.0,1196.0,completed
+ORD-1018,2024-01-20,CUST-123,Campinas,Moda,Tênis,1,320.0,320.0,cancelled
+ORD-1022,2024-01-22,CUST-114,Porto Alegre,Casa,Cafeteira,1,299.0,299.0,completed
+ORD-1068,2024-01-30,CUST-142,Salvador,Livros,SQL Prático,2,85.0,170.0,completed
+ORD-1104,2024-02-07,CUST-120,Belo Horizonte,Moda,Tênis,4,320.0,1280.0,completed
+ORD-1120,2024-02-17,CUST-103,Belo Horizonte,Moda,Jaqueta,4,280.0,1120.0,cancelled
+ORD-1040,2024-02-22,CUST-127,Campinas,Moda,Tênis,1,320.0,320.0,completed
+ORD-1098,2024-03-14,CUST-119,Porto Alegre,Moda,Jaqueta,1,280.0,280.0,completed
+ORD-1028,2024-03-18,CUST-135,São Paulo,Eletrônicos,Notebook,1,3500.0,3500.0,completed
+ORD-1042,2024-03-18,CUST-144,Rio de Janeiro,Eletrônicos,Teclado Mecânico,2,249.9,499.8,completed
+ORD-1006,2024-03-21,CUST-140,Porto Alegre,Moda,Mochila,2,180.0,360.0,completed
+ORD-1019,2024-03-21,CUST-131,Campinas,Eletrônicos,Mouse,2,89.9,179.8,cancelled
+ORD-1083,2024-03-28,CUST-126,Curitiba,Casa,Luminária,4,120.0,480.0,cancelled
+ORD-1092,2024-03-28,CUST-107,Porto Alegre,Livros,SQL Prático,2,85.0,170.0,cancelled
+ORD-1002,2024-03-30,CUST-102,São Paulo,Eletrônicos,Mouse,2,89.9,179.8,completed
+ORD-1119,2024-04-02,CUST-106,Campinas,Eletrônicos,Monitor 27,2,1299.0,2598.0,completed
+ORD-1025,2024-04-06,CUST-127,Belo Horizonte,Livros,Clean Code,4,110.0,440.0,completed
+ORD-1005,2024-04-09,CUST-122,Porto Alegre,Moda,Tênis,4,320.0,1280.0,cancelled
+ORD-1094,2024-04-11,CUST-113,Salvador,Casa,Aspirador,1,450.0,450.0,completed
+ORD-1036,2024-04-12,CUST-113,Porto Alegre,Moda,Tênis,3,320.0,960.0,completed
+ORD-1046,2024-04-20,CUST-102,Campinas,Livros,Python para Dados,2,95.0,190.0,cancelled
+ORD-1115,2024-05-09,CUST-137,Belo Horizonte,Eletrônicos,Monitor 27,1,1299.0,1299.0,cancelled
+ORD-1035,2024-05-14,CUST-119,Curitiba,Moda,Tênis,1,320.0,320.0,cancelled
+ORD-1016,2024-06-10,CUST-116,Porto Alegre,Casa,Luminária,1,120.0,120.0,completed
+ORD-1004,2024-06-12,CUST-121,Belo Horizonte,Casa,Cafeteira,3,299.0,897.0,cancelled
+ORD-1103,2024-06-13,CUST-144,Curitiba,Moda,Mochila,4,180.0,720.0,cancelled
+ORD-1020,2024-06-18,CUST-138,Curitiba,Casa,Luminária,2,120.0,240.0,cancelled
+ORD-1029,2024-06-19,CUST-130,Rio de Janeiro,Livros,Python para Dados,2,95.0,190.0,cancelled
+ORD-1074,2024-06-20,CUST-145,São Paulo,Casa,Aspirador,1,450.0,450.0,completed
+ORD-1056,2024-06-22,CUST-118,Porto Alegre,Moda,Tênis,2,320.0,640.0,completed
+ORD-1049,2024-07-01,CUST-116,São Paulo,Eletrônicos,Monitor 27,3,1299.0,3897.0,completed
+ORD-1088,2024-07-02,CUST-145,Porto Alegre,Casa,Aspirador,1,450.0,450.0,cancelled
+ORD-1070,2024-07-05,CUST-124,Belo Horizonte,Casa,Aspirador,3,450.0,1350.0,cancelled
+ORD-1087,2024-07-08,CUST-130,Belo Horizonte,Moda,Tênis,2,320.0,640.0,completed
+ORD-1057,2024-07-22,CUST-102,Rio de Janeiro,Livros,SQL Prático,1,85.0,85.0,pending
+ORD-1024,2024-08-07,CUST-136,Porto Alegre,Livros,Python para Dados,4,95.0,380.0,completed
+ORD-1031,2024-08-10,CUST-137,Salvador,Eletrônicos,Teclado Mecânico,1,249.9,249.9,cancelled
+ORD-1010,2024-08-22,CUST-120,Curitiba,Moda,Tênis,2,320.0,640.0,cancelled
+ORD-1023,2024-08-22,CUST-102,Campinas,Moda,Tênis,2,320.0,640.0,cancelled
+ORD-1027,2024-09-11,CUST-134,Curitiba,Casa,Aspirador,2,450.0,900.0,completed
+ORD-1030,2024-09-28,CUST-129,Belo Horizonte,Livros,SQL Prático,4,85.0,340.0,completed
+ORD-1080,2024-10-01,CUST-115,Campinas,Eletrônicos,Teclado Mecânico,4,249.9,999.6,cancelled
+ORD-1101,2024-10-02,CUST-111,Curitiba,Livros,Clean Code,2,110.0,220.0,cancelled
+ORD-1079,2024-10-03,CUST-134,Campinas,Livros,Clean Code,4,110.0,440.0,cancelled
+ORD-1086,2024-10-04,CUST-114,São Paulo,Casa,Aspirador,1,450.0,450.0,pending
+ORD-1039,2024-10-05,CUST-113,Salvador,Moda,Tênis,3,320.0,960.0,completed
+ORD-1071,2024-10-11,CUST-126,Belo Horizonte,Eletrônicos,Monitor 27,1,1299.0,1299.0,completed
+ORD-1048,2024-10-12,CUST-132,Curitiba,Moda,Tênis,1,320.0,320.0,completed
+ORD-1096,2024-10-22,CUST-144,Campinas,Livros,Python para Dados,2,95.0,190.0,pending
+ORD-1089,2024-10-26,CUST-108,Salvador,Livros,Python para Dados,1,95.0,95.0,cancelled
+ORD-1038,2024-11-02,CUST-106,Rio de Janeiro,Moda,Tênis,1,320.0,320.0,completed
+ORD-1043,2024-11-11,CUST-102,Belo Horizonte,Casa,Luminária,2,120.0,240.0,completed
+ORD-1011,2024-11-18,CUST-131,Curitiba,Livros,Python para Dados,3,95.0,285.0,pending
+ORD-1100,2024-11-26,CUST-101,São Paulo,Casa,Luminária,1,120.0,120.0,pending
+ORD-1052,2024-12-04,CUST-142,Campinas,Eletrônicos,Teclado Mecânico,3,249.9,749.7,completed
+ORD-1117,2024-12-12,CUST-125,Salvador,Eletrônicos,Teclado Mecânico,4,249.9,999.6,pending
+ORD-1111,2024-12-14,CUST-132,Belo Horizonte,Eletrônicos,Teclado Mecânico,3,249.9,749.7,cancelled
+ORD-1047,2024-12-24,CUST-114,Rio de Janeiro,Eletrônicos,Mouse,4,89.9,359.6,completed
+ORD-1072,2024-12-24,CUST-104,Campinas,Eletrônicos,Notebook,2,3500.0,7000.0,completed
+ORD-1082,2024-12-29,CUST-121,Belo Horizonte,Moda,Mochila,1,180.0,180.0,completed
+ORD-1008,2025-01-08,CUST-122,Rio de Janeiro,Moda,Mochila,1,180.0,180.0,completed
+ORD-1085,2025-01-12,CUST-133,Belo Horizonte,Livros,SQL Prático,3,85.0,255.0,cancelled
+ORD-1037,2025-01-13,CUST-128,Campinas,Moda,Mochila,1,180.0,180.0,cancelled
+ORD-1113,2025-01-21,CUST-120,Campinas,Casa,Luminária,2,120.0,240.0,completed
+ORD-1067,2025-02-03,CUST-126,Porto Alegre,Casa,Aspirador,2,450.0,900.0,cancelled
+ORD-1053,2025-02-16,CUST-135,Rio de Janeiro,Casa,Aspirador,4,450.0,1800.0,completed
+ORD-1114,2025-02-24,CUST-130,Salvador,Livros,Clean Code,2,110.0,220.0,completed
+ORD-1045,2025-02-26,CUST-121,Campinas,Livros,SQL Prático,2,85.0,170.0,pending
+ORD-1065,2025-02-28,CUST-134,Curitiba,Livros,Python para Dados,2,95.0,190.0,cancelled
+ORD-1050,2025-03-22,CUST-132,São Paulo,Livros,SQL Prático,2,85.0,170.0,pending
+ORD-1051,2025-03-22,CUST-134,Salvador,Casa,Aspirador,4,450.0,1800.0,pending
+ORD-1062,2025-04-01,CUST-130,Curitiba,Moda,Tênis,3,320.0,960.0,cancelled
+ORD-1084,2025-04-03,CUST-105,Belo Horizonte,Casa,Aspirador,2,450.0,900.0,cancelled
+ORD-1093,2025-04-06,CUST-119,Campinas,Livros,Clean Code,1,110.0,110.0,pending
+ORD-1110,2025-04-12,CUST-124,Rio de Janeiro,Casa,Cafeteira,3,299.0,897.0,cancelled
+ORD-1090,2025-05-05,CUST-111,São Paulo,Moda,Jaqueta,1,280.0,280.0,cancelled
+ORD-1063,2025-05-11,CUST-117,Curitiba,Eletrônicos,Teclado Mecânico,2,249.9,499.8,completed
+ORD-1118,2025-05-14,CUST-102,Porto Alegre,Eletrônicos,Mouse,3,89.9,269.7,pending
+ORD-1091,2025-05-18,CUST-140,Salvador,Eletrônicos,Mouse,2,89.9,179.8,completed
+ORD-1109,2025-05-25,CUST-118,Porto Alegre,Moda,Jaqueta,4,280.0,1120.0,completed
+ORD-1032,2025-05-29,CUST-133,Rio de Janeiro,Eletrônicos,Notebook,2,3500.0,7000.0,completed
+ORD-1077,2025-06-02,CUST-100,Campinas,Livros,Clean Code,1,110.0,110.0,completed
+ORD-1013,2025-06-05,CUST-103,Campinas,Eletrônicos,Mouse,2,89.9,179.8,cancelled
+ORD-1060,2025-06-14,CUST-135,Rio de Janeiro,Eletrônicos,Monitor 27,2,1299.0,2598.0,pending
+ORD-1061,2025-06-27,CUST-138,Belo Horizonte,Livros,SQL Prático,4,85.0,340.0,cancelled
+ORD-1009,2025-06-30,CUST-110,Curitiba,Livros,Clean Code,2,110.0,220.0,completed
+ORD-1064,2025-07-07,CUST-109,Rio de Janeiro,Livros,SQL Prático,2,85.0,170.0,completed
+ORD-1095,2025-07-19,CUST-100,Curitiba,Livros,SQL Prático,4,85.0,340.0,completed
+ORD-1108,2025-07-19,CUST-114,Campinas,Eletrônicos,Monitor 27,1,1299.0,1299.0,completed
+ORD-1044,2025-07-27,CUST-126,Porto Alegre,Casa,Cafeteira,2,299.0,598.0,completed
+ORD-1003,2025-07-28,CUST-141,Salvador,Livros,Python para Dados,4,95.0,380.0,completed
+ORD-1012,2025-07-28,CUST-137,Curitiba,Livros,Clean Code,2,110.0,220.0,completed
+ORD-1081,2025-08-06,CUST-124,Belo Horizonte,Eletrônicos,Monitor 27,3,1299.0,3897.0,completed
+ORD-1058,2025-08-12,CUST-144,Curitiba,Livros,Clean Code,2,110.0,220.0,pending
+ORD-1075,2025-08-12,CUST-124,Curitiba,Casa,Cafeteira,2,299.0,598.0,completed
+ORD-1066,2025-08-21,CUST-101,Campinas,Livros,Clean Code,1,110.0,110.0,completed
+ORD-1097,2025-08-26,CUST-112,Curitiba,Eletrônicos,Mouse,2,89.9,179.8,completed
+ORD-1014,2025-09-02,CUST-124,Porto Alegre,Livros,SQL Prático,3,85.0,255.0,completed
+ORD-1055,2025-09-13,CUST-129,Curitiba,Livros,SQL Prático,2,85.0,170.0,pending
+ORD-1054,2025-09-22,CUST-125,Porto Alegre,Eletrônicos,Teclado Mecânico,3,249.9,749.7,cancelled
+ORD-1073,2025-09-28,CUST-108,Curitiba,Eletrônicos,Mouse,4,89.9,359.6,completed
+ORD-1069,2025-09-29,CUST-125,Porto Alegre,Eletrônicos,Notebook,4,3500.0,14000.0,cancelled
+ORD-1106,2025-10-02,CUST-103,Rio de Janeiro,Moda,Mochila,2,180.0,360.0,cancelled
+ORD-1078,2025-10-12,CUST-129,Salvador,Casa,Aspirador,2,450.0,900.0,pending
+ORD-1102,2025-10-12,CUST-105,Curitiba,Moda,Jaqueta,3,280.0,840.0,completed
+ORD-1041,2025-10-14,CUST-110,Salvador,Livros,SQL Prático,4,85.0,340.0,completed
+ORD-1001,2025-10-16,CUST-117,Rio de Janeiro,Casa,Cafeteira,1,299.0,299.0,cancelled
+ORD-1017,2025-10-16,CUST-112,Rio de Janeiro,Moda,Tênis,1,320.0,320.0,cancelled
+ORD-1034,2025-11-04,CUST-133,Belo Horizonte,Moda,Tênis,3,320.0,960.0,cancelled
+ORD-1105,2025-11-04,CUST-129,Curitiba,Eletrônicos,Mouse,3,89.9,269.7,cancelled
+ORD-1112,2025-11-06,CUST-109,Curitiba,Livros,Clean Code,3,110.0,330.0,cancelled
+ORD-1007,2025-11-08,CUST-118,São Paulo,Casa,Cafeteira,4,299.0,1196.0,pending
+ORD-1021,2025-11-18,CUST-128,Porto Alegre,Livros,Python para Dados,2,95.0,190.0,completed
+ORD-1026,2025-11-20,CUST-141,São Paulo,Eletrônicos,Monitor 27,3,1299.0,3897.0,completed
+ORD-1033,2025-11-22,CUST-125,São Paulo,Casa,Luminária,1,120.0,120.0,cancelled
+ORD-1015,2025-11-27,CUST-143,Porto Alegre,Moda,Mochila,3,180.0,540.0,cancelled
+ORD-1076,2025-12-01,CUST-107,Campinas,Eletrônicos,Teclado Mecânico,4,249.9,999.6,completed
+ORD-1107,2025-12-16,CUST-101,Salvador,Casa,Luminária,2,120.0,240.0,completed
+ORD-1099,2025-12-17,CUST-117,Porto Alegre,Livros,Clean Code,1,110.0,110.0,cancelled

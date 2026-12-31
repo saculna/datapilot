@@ -1,0 +1,124 @@
+order_id,order_date,customer_id,city,category,product,quantity,unit_price,total_amount,status
+ORD-1001,16/10/2025,CUST-117,Rio de Janeiro,Casa,Cafeteira,1,299.00,299.00,Cancelled
+ORD-1002,2024-03-30,CUST-102,São Paulo,Eletrônicos,Mouse,2,89.90,179.80,completed
+ORD-1003,28/07/2025,CUST-141, Salvador ,Livros,Python para Dados,4,95.00,380.00,completed
+ORD-1004,2024-06-12,CUST-121,Belo Horizonte,Casa,Cafeteira,3,"299,00","897,00",cancelled
+ORD-1005,2024-04-09,CUST-122,Porto Alegre,Moda,Tênis,4,320.00,1280.00,cancelled
+ORD-1006,2024-03-21,CUST-140,Porto Alegre,Moda,Mochila,2,180.00,360.00,completed
+ORD-1007,08/11/2025,CUST-118,São Paulo,Casa,Cafeteira,4,299.00,1196.00,pending
+ORD-1008,08/01/2025,CUST-122,Rio de Janeiro,Moda,Mochila,1,180.00,180.00,Completed
+ORD-1009,2025-06-30,CUST-110,Curitiba,Livros,Clean Code,2,110.00,220.00,completed
+ORD-1010,2024-08-22,CUST-120,Curitiba,Moda,Tênis,2,320.00,640.00,Cancelled
+ORD-1010,2024-08-22,CUST-120,Curitiba,Moda,Tênis,2,320.00,640.00,Cancelled
+ORD-1011,18/11/2024,CUST-131,Curitiba,Livros,Python para Dados,3,"95,00","285,00",pending
+ORD-1012,2025-07-28,CUST-137,Curitiba,Livros,Clean Code,2,110.00,220.00,Completed
+ORD-1013,2025-06-05,CUST-103,Campinas,Eletrônicos,Mouse,2,89.90,179.80,cancelled
+ORD-1014,02/09/2025,CUST-124,Porto Alegre,Livros,SQL Prático,3,85.00,255.00,completed
+ORD-1015,2025-11-27,CUST-143,Porto Alegre,Moda,Mochila,3,"180,00","540,00",cancelled
+ORD-1016,2024-06-10,CUST-116,Porto Alegre,Casa,Luminária,1,120.00,120.00,COMPLETED
+ORD-1017,2025-10-16,CUST-112,Rio de Janeiro,Moda,Tênis,1,320.00,320.00,cancelled
+ORD-1018,20/01/2024,CUST-123,Campinas,Moda,Tênis,1,320.00,320.00,Cancelled
+ORD-1019,21/03/2024,CUST-131,Campinas,Eletrônicos,Mouse,2,89.90,179.80,Cancelled
+ORD-1020,2024-06-18,CUST-138,Curitiba,Casa,Luminária,2,120.00,240.00,cancelled
+ORD-1021,2025-11-18,CUST-128,Porto Alegre,Livros,Python para Dados,2,95.00,190.00,COMPLETED
+ORD-1022,2024-01-22,CUST-114,Porto Alegre,Casa,Cafeteira,1,299.00,299.00,completed
+ORD-1023,22/08/2024,CUST-102,Campinas,Moda,Tênis,2,320.00,640.00,cancelled
+ORD-1024,2024-08-07,CUST-136,Porto Alegre,Livros,Python para Dados,4,95.00,380.00,Completed
+ORD-1025,06/04/2024,CUST-127,Belo Horizonte,Livros,Clean Code,4,110.00,440.00,completed
+ORD-1026,2025-11-20,CUST-141,São Paulo,Eletrônicos,Monitor 27,3,1299.00,3897.00,completed
+ORD-1027,11/09/2024,CUST-134,Curitiba,Casa,Aspirador,2,450.00,900.00,Completed
+ORD-1028,2024-03-18,CUST-135,São Paulo,Eletrônicos,Notebook,1,3500.00,3500.00,Completed
+ORD-1029,2024-06-19,CUST-130,Rio de Janeiro,Livros,Python para Dados,2,95.00,190.00,cancelled
+ORD-1030,2024-09-28,CUST-129,Belo Horizonte,Livros,SQL Prático,4,"85,00","340,00",COMPLETED
+ORD-1031,2024-08-10,CUST-137, Salvador ,Eletrônicos,Teclado Mecânico,1,"249,90","249,90",cancelled
+ORD-1032,2025-05-29,CUST-133,Rio de Janeiro,Eletrônicos,Notebook,2,"3500,00","7000,00",completed
+ORD-1033,2025-11-22,CUST-125,São Paulo,Casa,Luminária,1,120.00,120.00,cancelled
+ORD-1034,2025-11-04,CUST-133,Belo Horizonte,Moda,Tênis,3,320.00,960.00,cancelled
+ORD-1035,2024-05-14,CUST-119,Curitiba,Moda,Tênis,1,320.00,320.00,Cancelled
+ORD-1036,12/04/2024,CUST-113,Porto Alegre,Moda,Tênis,3,320.00,960.00,Completed
+ORD-1037,2025-01-13,CUST-128,Campinas,Moda,Mochila,1,180.00,180.00,Cancelled
+ORD-1038,2024-11-02,CUST-106,Rio de Janeiro,Moda,Tênis,1,320.00,320.00,Completed
+ORD-1039,2024-10-05,CUST-113, Salvador ,Moda,Tênis,3,320.00,960.00,COMPLETED
+ORD-1040,22/02/2024,CUST-127,Campinas,Moda,Tênis,1,320.00,320.00,Completed
+ORD-1041,2025-10-14,CUST-110, Salvador ,Livros,SQL Prático,4,85.00,340.00,completed
+ORD-1042,2024-03-18,CUST-144,Rio de Janeiro,Eletrônicos,Teclado Mecânico,2,249.90,499.80,completed
+ORD-1043,2024-11-11,CUST-102,Belo Horizonte,Casa,Luminária,2,120.00,240.00,COMPLETED
+ORD-1044,2025-07-27,CUST-126,Porto Alegre,Casa,Cafeteira,2,299.00,598.00,Completed
+ORD-1045,26/02/2025,CUST-121,Campinas,Livros,SQL Prático,2,85.00,170.00,pending
+ORD-1045,26/02/2025,CUST-121,Campinas,Livros,SQL Prático,2,85.00,170.00,pending
+ORD-1046,2024-04-20,CUST-102,Campinas,Livros,Python para Dados,2,95.00,190.00,cancelled
+ORD-1047,2024-12-24,CUST-114,Rio de Janeiro,Eletrônicos,Mouse,4,89.90,359.60,completed
+ORD-1048,2024-10-12,CUST-132,Curitiba,Moda,Tênis,1,320.00,320.00,COMPLETED
+ORD-1049,2024-07-01,CUST-116,São Paulo,Eletrônicos,Monitor 27,3,1299.00,3897.00,COMPLETED
+ORD-1050,2025-03-22,CUST-132,São Paulo,Livros,SQL Prático,2,85.00,170.00,pending
+ORD-1051,22/03/2025,CUST-134, Salvador ,Casa,Aspirador,4,"450,00","1800,00",pending
+ORD-1052,2024-12-04,CUST-142,Campinas,Eletrônicos,Teclado Mecânico,3,249.90,749.70,COMPLETED
+ORD-1053,2025-02-16,CUST-135,Rio de Janeiro,Casa,Aspirador,4,450.00,1800.00,Completed
+ORD-1054,2025-09-22,CUST-125,Porto Alegre,Eletrônicos,Teclado Mecânico,3,249.90,749.70,Cancelled
+ORD-1055,2025-09-13,CUST-129,Curitiba,Livros,SQL Prático,2,85.00,170.00,pending
+ORD-1056,2024-06-22,CUST-118,Porto Alegre,Moda,Tênis,2,320.00,640.00,Completed
+ORD-1057,22/07/2024,CUST-102,Rio de Janeiro,Livros,SQL Prático,1,85.00,85.00,pending
+ORD-1058,12/08/2025,CUST-144,Curitiba,Livros,Clean Code,2,"110,00","220,00",pending
+ORD-1059,2024-01-06,CUST-106,Campinas,Livros,Python para Dados,2,95.00,190.00,pending
+ORD-1060,2025-06-14,CUST-135,Rio de Janeiro,Eletrônicos,Monitor 27,2,1299.00,2598.00,pending
+ORD-1061,2025-06-27,CUST-138,Belo Horizonte,Livros,SQL Prático,4,85.00,340.00,Cancelled
+ORD-1062,2025-04-01,CUST-130,Curitiba,Moda,Tênis,3,320.00,960.00,Cancelled
+ORD-1063,2025-05-11,CUST-117,Curitiba,Eletrônicos,Teclado Mecânico,2,249.90,499.80,COMPLETED
+ORD-1064,07/07/2025,CUST-109,Rio de Janeiro,Livros,SQL Prático,2,85.00,170.00,completed
+ORD-1065,2025-02-28,CUST-134,Curitiba,Livros,Python para Dados,2,95.00,190.00,cancelled
+ORD-1066,2025-08-21,CUST-101,Campinas,Livros,Clean Code,1,110.00,110.00,COMPLETED
+ORD-1067,2025-02-03,CUST-126,Porto Alegre,Casa,Aspirador,2,450.00,900.00,cancelled
+ORD-1068,2024-01-30,CUST-142, Salvador ,Livros,SQL Prático,2,85.00,170.00,Completed
+ORD-1069,2025-09-29,CUST-125,Porto Alegre,Eletrônicos,Notebook,4,"3500,00","14000,00",cancelled
+ORD-1070,05/07/2024,CUST-124,Belo Horizonte,Casa,Aspirador,3,450.00,1350.00,cancelled
+ORD-1071,2024-10-11,CUST-126,Belo Horizonte,Eletrônicos,Monitor 27,1,1299.00,1299.00,completed
+ORD-1072,24/12/2024,CUST-104,Campinas,Eletrônicos,Notebook,2,"3500,00","7000,00",completed
+ORD-1073,28/09/2025,CUST-108,Curitiba,Eletrônicos,Mouse,4,89.90,359.60,COMPLETED
+ORD-1074,2024-06-20,CUST-145,São Paulo,Casa,Aspirador,1,450.00,450.00,COMPLETED
+ORD-1075,2025-08-12,CUST-124,Curitiba,Casa,Cafeteira,2,"299,00","598,00",COMPLETED
+ORD-1076,2025-12-01,CUST-107,Campinas,Eletrônicos,Teclado Mecânico,4,249.90,999.60,completed
+ORD-1077,2025-06-02,CUST-100,Campinas,Livros,Clean Code,1,110.00,110.00,COMPLETED
+ORD-1078,2025-10-12,CUST-129, Salvador ,Casa,Aspirador,2,450.00,900.00,pending
+ORD-1079,2024-10-03,CUST-134,Campinas,Livros,Clean Code,4,110.00,440.00,Cancelled
+ORD-1080,2024-10-01,CUST-115,Campinas,Eletrônicos,Teclado Mecânico,4,249.90,999.60,cancelled
+ORD-1081,2025-08-06,CUST-124,Belo Horizonte,Eletrônicos,Monitor 27,3,"1299,00","3897,00",Completed
+ORD-1082,2024-12-29,CUST-121,Belo Horizonte,Moda,Mochila,1,180.00,180.00,Completed
+ORD-1083,28/03/2024,CUST-126,Curitiba,Casa,Luminária,4,120.00,480.00,cancelled
+ORD-1084,2025-04-03,CUST-105,Belo Horizonte,Casa,Aspirador,2,450.00,900.00,Cancelled
+ORD-1085,2025-01-12,CUST-133,Belo Horizonte,Livros,SQL Prático,3,85.00,255.00,cancelled
+ORD-1086,2024-10-04,CUST-114,São Paulo,Casa,Aspirador,1,450.00,450.00,pending
+ORD-1087,08/07/2024,CUST-130,Belo Horizonte,Moda,Tênis,2,320.00,640.00,COMPLETED
+ORD-1088,2024-07-02,CUST-145,Porto Alegre,Casa,Aspirador,1,450.00,450.00,Cancelled
+ORD-1088,2024-07-02,CUST-145,Porto Alegre,Casa,Aspirador,1,450.00,450.00,Cancelled
+ORD-1089,2024-10-26,CUST-108, Salvador ,Livros,Python para Dados,1,95.00,95.00,cancelled
+ORD-1090,2025-05-05,CUST-111,São Paulo,Moda,Jaqueta,1,280.00,280.00,cancelled
+ORD-1091,18/05/2025,CUST-140, Salvador ,Eletrônicos,Mouse,2,89.90,179.80,COMPLETED
+ORD-1092,2024-03-28,CUST-107,Porto Alegre,Livros,SQL Prático,2,85.00,170.00,cancelled
+ORD-1093,2025-04-06,CUST-119,Campinas,Livros,Clean Code,1,110.00,110.00,pending
+ORD-1094,2024-04-11,CUST-113, Salvador ,Casa,Aspirador,1,"450,00","450,00",Completed
+ORD-1095,19/07/2025,CUST-100,Curitiba,Livros,SQL Prático,4,85.00,340.00,Completed
+ORD-1096,2024-10-22,CUST-144,Campinas,Livros,Python para Dados,2,95.00,190.00,pending
+ORD-1097,2025-08-26,CUST-112,Curitiba,Eletrônicos,Mouse,2,89.90,179.80,Completed
+ORD-1098,14/03/2024,CUST-119,Porto Alegre,Moda,Jaqueta,1,280.00,280.00,COMPLETED
+ORD-1099,2025-12-17,CUST-117,Porto Alegre,Livros,Clean Code,1,110.00,110.00,cancelled
+ORD-1100,2024-11-26,CUST-101,São Paulo,Casa,Luminária,1,120.00,120.00,pending
+ORD-1101,2024-10-02,CUST-111,Curitiba,Livros,Clean Code,2,110.00,220.00,cancelled
+ORD-1102,2025-10-12,CUST-105,Curitiba,Moda,Jaqueta,3,280.00,840.00,completed
+ORD-1103,2024-06-13,CUST-144,Curitiba,Moda,Mochila,4,180.00,720.00,Cancelled
+ORD-1104,2024-02-07,CUST-120,Belo Horizonte,Moda,Tênis,4,320.00,1280.00,completed
+ORD-1105,2025-11-04,CUST-129,Curitiba,Eletrônicos,Mouse,3,89.90,269.70,cancelled
+ORD-1106,2025-10-02,CUST-103,Rio de Janeiro,Moda,Mochila,2,180.00,360.00,cancelled
+ORD-1107,2025-12-16,CUST-101, Salvador ,Casa,Luminária,2,120.00,240.00,completed
+ORD-1108,2025-07-19,CUST-114,Campinas,Eletrônicos,Monitor 27,1,1299.00,1299.00,Completed
+ORD-1109,2025-05-25,CUST-118,Porto Alegre,Moda,Jaqueta,4,280.00,1120.00,Completed
+ORD-1110,2025-04-12,CUST-124,Rio de Janeiro,Casa,Cafeteira,3,299.00,897.00,cancelled
+ORD-1111,2024-12-14,CUST-132,Belo Horizonte,Eletrônicos,Teclado Mecânico,3,249.90,749.70,Cancelled
+ORD-1112,2025-11-06,CUST-109,Curitiba,Livros,Clean Code,3,110.00,330.00,Cancelled
+ORD-1113,2025-01-21,CUST-120,Campinas,Casa,Luminária,2,120.00,240.00,Completed
+ORD-1114,24/02/2025,CUST-130, Salvador ,Livros,Clean Code,2,110.00,220.00,completed
+ORD-1115,2024-05-09,CUST-137,Belo Horizonte,Eletrônicos,Monitor 27,1,1299.00,1299.00,cancelled
+ORD-1116,2024-01-16,CUST-126,Campinas,Casa,Cafeteira,4,299.00,1196.00,COMPLETED
+ORD-1117,2024-12-12,CUST-125, Salvador ,Eletrônicos,Teclado Mecânico,4,249.90,999.60,pending
+ORD-1118,2025-05-14,CUST-102,Porto Alegre,Eletrônicos,Mouse,3,89.90,269.70,pending
+ORD-1119,2024-04-02,CUST-106,Campinas,Eletrônicos,Monitor 27,2,1299.00,2598.00,completed
+ORD-1120,2024-02-17,CUST-103,Belo Horizonte,Moda,Jaqueta,4,"280,00","1120,00",Cancelled

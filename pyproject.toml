@@ -1,0 +1,12 @@
+[project]
+name = "datapilot"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "openrouter>=1.3.358",
+    "pandas>=2.2",
+    "pandas-stubs>=3.1.2.261202",
+    "plotly>=5.0",
+    "python-dotenv>=1.2.5",
+    "streamlit>=1.59",
+]
