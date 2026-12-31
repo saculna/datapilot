@@ -43,6 +43,8 @@ ambos também disponíveis como ferramentas do chat.
 
 ## Telas
 
-![Painel](docs/painel.png)
+![Painel]<img width="3440" height="3068" alt="painel" src="https://github.com/user-attachments/assets/14c769ef-f6ed-4f94-ae9a-e8d3c6200e51" />
 
-![Conversa respondida](docs/chat.png)
+
+![Conversa respondida]<img width="1491" height="841" alt="chat" src="https://github.com/user-attachments/assets/266a7f1e-d5e5-49cf-9d19-65a3bb013d33" />
+
