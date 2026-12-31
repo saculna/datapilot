@@ -27,6 +27,14 @@ uv run python main.py
 uv run streamlit run src/app.py
 ```
 
+ou
+
+```
+py -m uv sync
+py -m uv run python main.py
+py -m uv run streamlit run src/app.py
+```
+
 ## Ferramentas que o modelo pode chamar
 
 | Ferramenta | O que retorna |
